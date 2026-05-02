@@ -1,0 +1,582 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+<title>by True Lab — Good Girl · Спрей для волос</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,700;1,500&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  font-family: 'Nunito', sans-serif;
+  background: #f0f4fa;
+  color: #0d1b3e;
+  overflow-x: hidden;
+}
+
+/* HERO */
+.hero {
+  background: linear-gradient(160deg, #0a1628 0%, #1a2d5a 50%, #0d1e45 100%);
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 0 0 52px;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero-glow {
+  position: absolute;
+  top: -60px;
+  right: -60px;
+  width: 280px;
+  height: 280px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(100,130,255,0.12) 0%, transparent 70%);
+}
+
+.hero-glow2 {
+  position: absolute;
+  bottom: 100px;
+  left: -80px;
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(201,169,122,0.08) 0%, transparent 70%);
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  padding: 0 24px;
+}
+
+.hero-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #a0b4e8;
+  border: 1px solid rgba(160,180,232,0.3);
+  border-radius: 20px;
+  padding: 5px 14px;
+  margin-bottom: 22px;
+}
+
+.hero-title {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(40px, 12vw, 60px);
+  font-weight: 700;
+  line-height: 1.0;
+  color: #fff;
+  margin-bottom: 10px;
+}
+
+.hero-title em {
+  font-style: italic;
+  color: #c9a97a;
+}
+
+.hero-sub {
+  font-size: 15px;
+  line-height: 1.55;
+  color: rgba(255,255,255,0.6);
+  margin-bottom: 28px;
+  max-width: 300px;
+}
+
+.hero-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 32px;
+}
+
+.badge {
+  font-size: 12px;
+  font-weight: 700;
+  padding: 6px 13px;
+  border-radius: 20px;
+  background: rgba(255,255,255,0.08);
+  border: 1px solid rgba(255,255,255,0.14);
+  color: rgba(255,255,255,0.85);
+}
+
+.badge.gold {
+  background: rgba(201,169,122,0.15);
+  border-color: rgba(201,169,122,0.35);
+  color: #c9a97a;
+}
+
+.cta-btn {
+  display: block;
+  width: 100%;
+  max-width: 380px;
+  background: #c9a97a;
+  color: #0d1b3e;
+  font-family: 'Nunito', sans-serif;
+  font-size: 17px;
+  font-weight: 700;
+  text-align: center;
+  text-decoration: none;
+  padding: 18px 24px;
+  border-radius: 16px;
+  border: none;
+  cursor: pointer;
+  transition: opacity 0.2s, transform 0.15s;
+  letter-spacing: 0.01em;
+}
+
+.cta-btn:active { transform: scale(0.97); opacity: 0.9; }
+
+/* BENEFITS */
+.benefits {
+  background: #fff;
+  padding: 48px 24px;
+}
+
+.section-label {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #1a3a7a;
+  margin-bottom: 24px;
+}
+
+.benefit-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.benefit-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  padding: 16px;
+  background: #f0f4fa;
+  border: 1px solid #d0daf0;
+  border-radius: 14px;
+}
+
+.benefit-num {
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+  background: #1a2d5a;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 17px;
+  font-weight: 700;
+  color: #c9a97a;
+  flex-shrink: 0;
+}
+
+.benefit-text strong {
+  display: block;
+  font-size: 14px;
+  font-weight: 700;
+  color: #0d1b3e;
+  margin-bottom: 3px;
+}
+
+.benefit-text span {
+  font-size: 13px;
+  color: #5a6a8a;
+  line-height: 1.45;
+}
+
+/* BADD SECTION */
+.badd {
+  background: #0d1e45;
+  padding: 48px 24px;
+}
+
+.badd .section-label {
+  color: #a0b4e8;
+}
+
+.badd-title {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 28px;
+  font-weight: 700;
+  color: #fff;
+  line-height: 1.2;
+  margin-bottom: 24px;
+}
+
+.badd-title em {
+  font-style: italic;
+  color: #c9a97a;
+}
+
+.badd-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 32px;
+}
+
+.badd-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  background: rgba(255,255,255,0.06);
+  border: 1px solid rgba(255,255,255,0.1);
+  border-radius: 12px;
+  padding: 14px 16px;
+}
+
+.badd-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #c9a97a;
+  flex-shrink: 0;
+  margin-top: 6px;
+}
+
+.badd-item-text {
+  font-size: 14px;
+  color: rgba(255,255,255,0.85);
+  line-height: 1.45;
+}
+
+.badd-expert {
+  background: rgba(201,169,122,0.1);
+  border: 1px solid rgba(201,169,122,0.25);
+  border-radius: 14px;
+  padding: 16px;
+  font-size: 14px;
+  color: #c9a97a;
+  line-height: 1.5;
+  margin-bottom: 32px;
+}
+
+/* SCENT */
+.scent {
+  background: #f0f4fa;
+  padding: 48px 24px;
+  border-top: 1px solid #d0daf0;
+}
+
+.scent-card {
+  background: #fff;
+  border: 1px solid #d0daf0;
+  border-radius: 16px;
+  padding: 24px 20px;
+  margin-bottom: 16px;
+}
+
+.scent-headline {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 26px;
+  font-weight: 700;
+  color: #0d1b3e;
+  margin-bottom: 8px;
+  line-height: 1.2;
+}
+
+.scent-headline em {
+  font-style: italic;
+  color: #1a3a7a;
+}
+
+.scent-sub {
+  font-size: 14px;
+  color: #5a6a8a;
+  margin-bottom: 16px;
+  line-height: 1.5;
+}
+
+.scent-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.scent-pill {
+  font-size: 12px;
+  font-weight: 700;
+  padding: 6px 14px;
+  border-radius: 20px;
+  background: #f0f4fa;
+  border: 1px solid #c0cce8;
+  color: #1a3a7a;
+}
+
+.scent-pill.gold {
+  background: rgba(201,169,122,0.1);
+  border-color: rgba(201,169,122,0.4);
+  color: #8a6030;
+}
+
+/* WHO */
+.who {
+  background: #fff;
+  padding: 40px 24px;
+  border-top: 1px solid #d0daf0;
+}
+
+.who-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.who-item {
+  background: #f0f4fa;
+  border-radius: 12px;
+  padding: 12px 14px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #0d1b3e;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.who-check {
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: #1a2d5a;
+  color: #c9a97a;
+  font-size: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+/* HOW */
+.how {
+  background: #f0f4fa;
+  padding: 48px 24px;
+  border-top: 1px solid #d0daf0;
+}
+
+.steps {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 32px;
+}
+
+.step {
+  flex: 1;
+  background: #fff;
+  border: 1px solid #d0daf0;
+  border-radius: 14px;
+  padding: 16px 10px;
+  text-align: center;
+}
+
+.step-num {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: #1a2d5a;
+  color: #c9a97a;
+  font-size: 13px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 8px;
+}
+
+.step-text {
+  font-size: 12px;
+  color: #3a4a6a;
+  line-height: 1.4;
+}
+
+.bottom-cta { text-align: center; }
+
+.bottom-cta p {
+  font-size: 13px;
+  color: #7a8aaa;
+  margin-top: 12px;
+}
+
+.trust-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 14px;
+  padding: 20px 0 0;
+}
+
+.trust-item {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+  color: #5a6a8a;
+}
+
+.trust-dot {
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: #1a3a7a;
+  flex-shrink: 0;
+}
+</style>
+</head>
+<body>
+
+<!-- БЛОК 1: ГЕРОЙ -->
+<section class="hero">
+  <div class="hero-glow"></div>
+  <div class="hero-glow2"></div>
+  <div class="hero-content">
+    <div class="hero-tag">✦ by True Lab · Good Girl</div>
+    <h1 class="hero-title">Гладкие.<br>Блестящие.<br><em>Каждый день.</em></h1>
+    <p class="hero-sub">Парфюмированный спрей для лёгкого расчёсывания с ароматом Good Girl, BADD-молекулой и SPF-защитой.</p>
+    <div class="hero-badges">
+      <span class="badge gold">Держится 48 часов</span>
+      <span class="badge">Термозащита</span>
+      <span class="badge">С SPF</span>
+      <span class="badge">Несмываемый</span>
+    </div>
+    <a class="cta-btn" href="https://uzum.uz/ru/product/protiv-vypadeniya-volos-indigo---251-2514147?skuId=9063359">Купить на Uzum →</a>
+  </div>
+</section>
+
+<!-- БЛОК 2: ПРЕИМУЩЕСТВА -->
+<section class="benefits">
+  <div class="section-label">Что получаешь</div>
+  <div class="benefit-list">
+    <div class="benefit-item">
+      <div class="benefit-num">1</div>
+      <div class="benefit-text">
+        <strong>Мгновенно распутывает и смягчает</strong>
+        <span>Убирает пушение, сухость и ломкость — одним нажатием</span>
+      </div>
+    </div>
+    <div class="benefit-item">
+      <div class="benefit-num">2</div>
+      <div class="benefit-text">
+        <strong>Аромат Good Girl до 48 часов</strong>
+        <span>Тонкий, стойкий, узнаваемый шлейф. Не конфликтует с твоим парфюмом</span>
+      </div>
+    </div>
+    <div class="benefit-item">
+      <div class="benefit-num">3</div>
+      <div class="benefit-text">
+        <strong>Комплексная защита с SPF</strong>
+        <span>Предотвращает выгорание, пересушивание и ломкость от солнца</span>
+      </div>
+    </div>
+    <div class="benefit-item">
+      <div class="benefit-num">4</div>
+      <div class="benefit-text">
+        <strong>Термозащита при укладке</strong>
+        <span>Защищает волосы от фена и утюжка — используй каждый день</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- БЛОК 3: МОЛЕКУЛА BADD -->
+<section class="badd">
+  <div class="section-label">Технология восстановления</div>
+  <div class="badd-title">Молекула BADD —<br><em>несмываемый результат</em></div>
+  <div class="badd-list">
+    <div class="badd-item">
+      <div class="badd-dot"></div>
+      <div class="badd-item-text">Уменьшает ломкость и сечение волос</div>
+    </div>
+    <div class="badd-item">
+      <div class="badd-dot"></div>
+      <div class="badd-item-text">Ликвидирует последствия окрашивания, солнца и фена</div>
+    </div>
+    <div class="badd-item">
+      <div class="badd-dot"></div>
+      <div class="badd-item-text">Восстанавливает прочность волоса на молекулярном уровне</div>
+    </div>
+  </div>
+  <div class="badd-expert">
+    ✦ Используется специалистами как восстановление после окрашивания и горячей укладки
+  </div>
+  <a class="cta-btn" href="https://uzum.uz/ru/product/protiv-vypadeniya-volos-indigo---251-2514147?skuId=9063359">Купить на Uzum →</a>
+</section>
+
+<!-- БЛОК 4: АРОМАТ -->
+<section class="scent">
+  <div class="section-label">Парфюмированный шлейф</div>
+  <div class="scent-card">
+    <div class="scent-headline">Аромат в стиле<br><em>Good Girl</em></div>
+    <div class="scent-sub">Тонкий, стойкий, узнаваемый. Результат уходовой дорогой косметики — по доступной цене.</div>
+    <div class="scent-pills">
+      <span class="scent-pill gold">До 48 часов</span>
+      <span class="scent-pill">Экономичный расход</span>
+      <span class="scent-pill">Для ежедневного ухода</span>
+    </div>
+  </div>
+</section>
+
+<!-- БЛОК 5: КОМУ ПОДХОДИТ -->
+<section class="who">
+  <div class="section-label">Кому подходит</div>
+  <div class="who-grid">
+    <div class="who-item">
+      <div class="who-check">✓</div>
+      Вьющимся волосам
+    </div>
+    <div class="who-item">
+      <div class="who-check">✓</div>
+      Окрашенным волосам
+    </div>
+    <div class="who-item">
+      <div class="who-check">✓</div>
+      Пушащимся волосам
+    </div>
+    <div class="who-item">
+      <div class="who-check">✓</div>
+      Повреждённым волосам
+    </div>
+  </div>
+</section>
+
+<!-- БЛОК 6: КАК ИСПОЛЬЗОВАТЬ + CTA -->
+<section class="how">
+  <div class="section-label">Как использовать</div>
+  <div class="steps">
+    <div class="step">
+      <div class="step-num">1</div>
+      <div class="step-text">Распылить по длине</div>
+    </div>
+    <div class="step">
+      <div class="step-num">2</div>
+      <div class="step-text">Распределить руками</div>
+    </div>
+    <div class="step">
+      <div class="step-num">3</div>
+      <div class="step-text">Уложить как обычно</div>
+    </div>
+  </div>
+
+  <div class="bottom-cta">
+    <a class="cta-btn" href="https://uzum.uz/ru/product/protiv-vypadeniya-volos-indigo---251-2514147?skuId=9063359">Купить на Uzum →</a>
+    <p>Доставка по Ташкенту · Оплата при получении</p>
+  </div>
+
+  <div class="trust-row">
+    <div class="trust-item"><div class="trust-dot"></div>Производство по ГОСТ</div>
+    <div class="trust-item"><div class="trust-dot"></div>Соответствие ТР ТС</div>
+    <div class="trust-item"><div class="trust-dot"></div>Одобрено трихологами</div>
+  </div>
+</section>
+
+</body>
+</html>
